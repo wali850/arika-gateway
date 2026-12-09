@@ -1,0 +1,14 @@
+# Arika public gateway for the NEW Cloudflare account (essamohammadelectronicmen@gmail.com)
+# Forwards every request to the space worker, adding the public-access header it requires.
+# Keeps the name "facebook-whatsapp-app" so the public URL does not change.
+name = "facebook-whatsapp-app"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+SPACE_SHORTCODE = "e64bb7ab2e71b3eccf51a3e056d9bf47"
+
+[[services]]
+binding = "SPACE"
+service = "arika-space"
